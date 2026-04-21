@@ -1,0 +1,43 @@
+export const company = {
+  name: "Stanley Property Management",
+  legalName: "Stanley Property Management SRL",
+  shortName: "Stanley PM",
+  tagline:
+    "Administrare imobiliară disciplinată pentru asociații de proprietari din București.",
+  foundedYear: 2016,
+  city: "București",
+  phone: "+40 31 229 47 18",
+  phoneHref: "tel:+40312294718",
+  whatsapp: "+40 741 004 004",
+  whatsappHref: "https://wa.me/40741004004",
+  email: "contact@stanleypm.ro",
+  emailHref: "mailto:contact@stanleypm.ro",
+  dpoEmail: "dpo@stanleypm.ro",
+  dpoEmailHref: "mailto:dpo@stanleypm.ro",
+  address: {
+    street: "Bd. Primăverii 19",
+    postalCode: "011972",
+    city: "București",
+    country: "România",
+  },
+  legal: {
+    cui: "RO36465856",
+    regCom: "J40/11363/2016",
+  },
+  areas: [
+    "Sectorul 1",
+    "Sectorul 2",
+    "Sectorul 3",
+    "Sectorul 4",
+    "Sectorul 5",
+    "Sectorul 6",
+    "Ilfov",
+  ],
+  hours: "Luni – Vineri · 09:00 – 18:00",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://stanleypm.ro",
+  anpc: {
+    sol: "https://anpc.ro/ce-este-sal/",
+    odr: "https://ec.europa.eu/consumers/odr",
+    main: "https://anpc.ro",
+  },
+} as const;
